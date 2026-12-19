@@ -2,6 +2,14 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobFlow.Scheduler", "JobFlow.Scheduler\JobFlow.Scheduler.csproj", "{93CB9439-E7B2-4DFB-B846-DC52185DA0EA}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobFlow.Core", "JobFlow.Core\JobFlow.Core.csproj", "{2B733D50-6756-48ED-AE3F-25613C6206A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobFlow.Infrastructure", "JobFlow.Infrastructure\JobFlow.Infrastructure.csproj", "{CAB3BD98-40AF-4C74-97B7-1DC8F9D5A887}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobFlow.WebApi", "JobFlow.WebApi\JobFlow.WebApi.csproj", "{6C5D518A-77C7-4545-835C-33F02D2BB77C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JobFlow.Application", "JobFlow.Application\JobFlow.Application.csproj", "{E6228C65-C646-4A7D-9154-A8FA8E6DFC17}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +20,21 @@ Global
 		{93CB9439-E7B2-4DFB-B846-DC52185DA0EA}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{93CB9439-E7B2-4DFB-B846-DC52185DA0EA}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{93CB9439-E7B2-4DFB-B846-DC52185DA0EA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2B733D50-6756-48ED-AE3F-25613C6206A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2B733D50-6756-48ED-AE3F-25613C6206A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2B733D50-6756-48ED-AE3F-25613C6206A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2B733D50-6756-48ED-AE3F-25613C6206A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CAB3BD98-40AF-4C74-97B7-1DC8F9D5A887}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAB3BD98-40AF-4C74-97B7-1DC8F9D5A887}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAB3BD98-40AF-4C74-97B7-1DC8F9D5A887}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAB3BD98-40AF-4C74-97B7-1DC8F9D5A887}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6C5D518A-77C7-4545-835C-33F02D2BB77C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6C5D518A-77C7-4545-835C-33F02D2BB77C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6C5D518A-77C7-4545-835C-33F02D2BB77C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6C5D518A-77C7-4545-835C-33F02D2BB77C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E6228C65-C646-4A7D-9154-A8FA8E6DFC17}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E6228C65-C646-4A7D-9154-A8FA8E6DFC17}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E6228C65-C646-4A7D-9154-A8FA8E6DFC17}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E6228C65-C646-4A7D-9154-A8FA8E6DFC17}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal

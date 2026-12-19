@@ -1,0 +1,6 @@
+@JobFlow.WebApi_HostAddress = http://localhost:5192
+
+GET {{JobFlow.WebApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
