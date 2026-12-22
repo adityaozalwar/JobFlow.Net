@@ -27,6 +27,7 @@
 
     <ItemGroup>
         <ProjectReference Include="..\JobFlow.Core\JobFlow.Core.csproj" />
+        <ProjectReference Include="..\JobFlow.Application\JobFlow.Application.csproj" />
     </ItemGroup>
 
 </Project>

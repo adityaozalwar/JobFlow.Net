@@ -12,7 +12,7 @@ using Microsoft.OpenApi;
 
 var builder = WebApplication.CreateBuilder(args);
 
-builder.Services.AddInfrastructure(builder.Configuration);
+builder.Services.AddInfrastructure(builder.Configuration).AddJwtConfiguration(builder.Configuration);
 builder.Services.AddApplication();
 
 // Controllers + model-validation errors in ApiResponse format (400)

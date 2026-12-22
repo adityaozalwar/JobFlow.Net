@@ -1,4 +1,3 @@
-
 using JobFlow.Application.Interfaces.IRepository;
 using JobFlow.Application.Interfaces.IService;
 using JobFlow.Infrastructure.DbContext;
@@ -37,12 +36,8 @@ public static class DependencyInjection
             .AddRoles<IdentityRole>()
             .AddEntityFrameworkStores<ApplicationDbContext>();
 
-        services.AddOptions<JwtSettings>()
-            .Bind(configuration.GetSection(JwtSettings.SectionName))
-            .ValidateDataAnnotations()
-            .ValidateOnStart();
-
         services.AddScoped<IAuthRepository, AuthRepository>();
+        services.AddScoped<IScheduledJobRepository, ScheduledJobRepository>();
         services.AddSingleton<IJwtTokenGenerator, JwtTokenGenerator>();
 
 

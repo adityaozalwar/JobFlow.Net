@@ -6,8 +6,4 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
-    <ItemGroup>
-      <ProjectReference Include="..\JobFlow.Application\JobFlow.Application.csproj" />
-    </ItemGroup>
-
 </Project>
