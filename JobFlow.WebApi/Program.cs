@@ -4,6 +4,7 @@ using JobFlow.Application.DTOs;
 using JobFlow.Infrastructure;
 using JobFlow.Infrastructure.DbSeeder;
 using JobFlow.Infrastructure.Identity;
+using JobFlow.Scheduler.Quartz;
 using JobFlow.WebApi.Middleware;
 using Microsoft.AspNetCore.Authentication.JwtBearer;
 using Microsoft.AspNetCore.Mvc;
@@ -14,6 +15,7 @@ var builder = WebApplication.CreateBuilder(args);
 
 builder.Services.AddInfrastructure(builder.Configuration).AddJwtConfiguration(builder.Configuration);
 builder.Services.AddApplication();
+builder.Services.AddJobFlowScheduling(builder.Configuration);
 
 // Controllers + model-validation errors in ApiResponse format (400)
 builder.Services.AddControllers().ConfigureApiBehaviorOptions(options =>

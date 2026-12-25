@@ -21,6 +21,7 @@
     <ItemGroup>
       <ProjectReference Include="..\JobFlow.Infrastructure\JobFlow.Infrastructure.csproj" />
       <ProjectReference Include="..\JobFlow.Application\JobFlow.Application.csproj" />
+      <ProjectReference Include="..\JobFlow.Scheduler.Quartz\JobFlow.Scheduler.Quartz.csproj" />
     </ItemGroup>
 
 </Project>

@@ -18,4 +18,8 @@
       </None>
     </ItemGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\JobFlow.Scheduler.Quartz\JobFlow.Scheduler.Quartz.csproj" />
+    </ItemGroup>
+
 </Project>

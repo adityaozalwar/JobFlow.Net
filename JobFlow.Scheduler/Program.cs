@@ -1,5 +1,8 @@
-﻿using JobFlow.Infrastructure;
+﻿using JobFlow.Application;
+using JobFlow.Infrastructure;
+using JobFlow.Scheduler.Quartz;
 using JobFlow.Scheduler.Services;
+using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.Hosting;
 using Quartz;
@@ -7,15 +10,9 @@ using Quartz;
 var builder = Host.CreateApplicationBuilder(args);
 
 builder.Services.AddInfrastructure(builder.Configuration);
+builder.Services.AddJobFlowScheduling(builder.Configuration);
+builder.Services.AddApplication();
 
-// Register Quartz scheduler
-builder.Services.AddQuartz(q =>
-{
-    q.ConfigureScheduler(options => options.InstanceName = "JobFlow.Schedular");
-    q.UseDefaultThreadPool(maxConcurrency: 1);
-});
-
-// Register Quartz hosted service
 builder.Services.AddQuartzHostedService(options => options.WaitForJobsToComplete = true );
 
 builder.Services.AddHostedService<ScheduledJobDispatcher>();

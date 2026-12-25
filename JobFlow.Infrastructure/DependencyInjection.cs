@@ -38,6 +38,7 @@ public static class DependencyInjection
 
         services.AddScoped<IAuthRepository, AuthRepository>();
         services.AddScoped<IScheduledJobRepository, ScheduledJobRepository>();
+        services.AddScoped<IBatchJobRepository, BatchJobRepository>();
         services.AddSingleton<IJwtTokenGenerator, JwtTokenGenerator>();
 
 

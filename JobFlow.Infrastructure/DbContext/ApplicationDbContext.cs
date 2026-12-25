@@ -24,5 +24,7 @@ public class ApplicationDbContext : IdentityDbContext<ApplicationUser>
             .WithOne(b => b.ScheduledJob)
             .HasForeignKey(b => b.ScheduledJobId)
             .OnDelete(DeleteBehavior.SetNull);
+        
+        builder.HasDefaultSchema("app");
     }
 }
